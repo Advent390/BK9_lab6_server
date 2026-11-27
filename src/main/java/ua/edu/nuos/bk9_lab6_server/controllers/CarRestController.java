@@ -13,15 +13,6 @@ import ua.edu.nuos.bk9_lab6_server.service.CarService;
 import java.net.URI;
 import java.util.List;
 
-/**
- * REST API для таблиці car.
- *
- * GET    /api/cars            - список авто (необов'язковий фільтр ?brand=BMW)
- * GET    /api/cars/{id}       - одне авто
- * POST   /api/cars            - створити авто
- * PUT    /api/cars/{id}       - оновити авто
- * DELETE /api/cars/{id}       - видалити авто
- */
 @RestController
 @RequestMapping("/api/cars")
 @AllArgsConstructor

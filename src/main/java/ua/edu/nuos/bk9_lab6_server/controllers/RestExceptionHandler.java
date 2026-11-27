@@ -11,10 +11,6 @@ import ua.edu.nuos.bk9_lab6_server.exception.CarNotFoundException;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/**
- * Перетворює помилки REST API на JSON-відповіді з правильним HTTP-статусом.
- * Діє лише на CarRestController, тому веб-сторінки (/car) не зачіпає.
- */
 @RestControllerAdvice(assignableTypes = CarRestController.class)
 public class RestExceptionHandler {
 
